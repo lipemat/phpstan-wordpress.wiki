@@ -10,3 +10,10 @@ scanFiles:
 scanFiles:
   - %rootDir%/../../lipemat/phpstan-wordpress/stubs/wp-cli/php-cli-tools-0.11.php
 ```
+
+## WooCommerce Stubs
+Version 3 will no longer include any WooCommerce related stubs. 
+
+As it turns out, WooCommerce is updated frequently and various projects will use various versions of WooCommerce and WooCommerce Subscriptions at various times. (notice all the "various"). With each project requiring its specific version of the stubs it makes more sense to require the necessary version in the project's composer.json file instead of from the phpstan-wordpress library.
+
+The [`woocommerce-subscriptions.sh`](https://github.com/lipemat/phpstan-wordpress/blob/master/dev/stub-generators/woocommerce-subscriptions.sh) stub generator will remain in the repository. You may use the generator to run off a stub file for WooCommerce Subscription at any time. 
