@@ -1,4 +1,4 @@
-Version 4 was update to support PHPStan 2.0.
+Version 4 was updated to support PHPStan 2
 
 ## Migrating
 1. Everything provided by this library will continue to work the same without any migration steps. 
